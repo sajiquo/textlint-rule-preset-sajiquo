@@ -12,8 +12,8 @@ dependencies:
     specifier: ^13.3.2
     version: 13.3.2
   '@textlint/module-interop':
-    specifier: ^13.3.2
-    version: 13.3.2
+    specifier: ^16.0.0
+    version: 16.2.2
   '@textlint/types':
     specifier: ^13.3.2
     version: 13.3.2
@@ -154,8 +154,8 @@ packages:
       - supports-color
     dev: false
 
-  /@textlint/module-interop@13.3.2:
-    resolution: {integrity: sha512-JPHAZlWXgedDCoaTT21dln8u+sPVJUGPw283Oxz1k24x2MWaFZO7EReu/K4QepdxNKOpdllp2DqvnWgnvZoPOg==}
+  /@textlint/module-interop@16.2.2:
+    resolution: {integrity: sha512-sX/RXjbAgU9d+kODDZMf6oG2N4tP81SnlMz//nf1x4hQZBGR/+TLDqYjJQCRqZbA9GMHBoO1uh1zC7FxFBi1xA==}
     dev: false
 
   /@textlint/regexp-string-matcher@1.1.1:
